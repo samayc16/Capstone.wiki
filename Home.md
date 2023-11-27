@@ -1,5 +1,5 @@
 # Full STEAM Ahead: An Open-Source Education Kit
-![image](https://github.gatech.edu/Full-STEAM-Ahead/Capstone_Fall_2023/blob/main/theHope.png)
+![image](https://github.com/samayc16/Capstone/blob/main/theHope.png)
 
 ## Welcome to Our Project!
 
